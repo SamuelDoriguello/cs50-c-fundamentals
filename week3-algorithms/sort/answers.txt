@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: Because, this is the one that takes more time to sort the reversed and random datas, thats the wors-case scenario for Bubble sorts.
+
+sort2 uses: Merge Sort
+
+How do you know?: Because, the sort2 algorithm has the fastest results than the others, specially when he need to sort a large bunch of data.
+
+sort3 uses: Selection Sort
+
+How do you know?: Because, to sort large datas, he has the second best times.
